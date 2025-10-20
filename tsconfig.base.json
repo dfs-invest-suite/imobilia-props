@@ -18,7 +18,9 @@
     "target": "es2022",
     "customConditions": ["@imobilia-props/source"],
     "paths": {
-      "@imobilia/shared/telemetry": ["shared/telemetry/src/index.ts"]
+      "@imobilia/libs/shared/telemetry": ["libs/shared/telemetry/src/index.ts"],
+      "@imobilia/libs/shared/ui": ["libs/shared/ui/src/index.ts"],
+      "@imobilia/libs/shared/utils": ["libs/shared/utils/src/index.ts"]
     }
   }
 }
