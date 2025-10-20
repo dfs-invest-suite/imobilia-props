@@ -1,90 +1,87 @@
-# ImobiliaProps
+<div align="center">
+  <!-- Reemplazar con el logo de Imobilia Props -->
+  <img src="URL_DEL_LOGO" alt="Logo de Imobilia Props" width="150"/>
+  <h1>Imobilia Props: Portal Inmobiliario de Próxima Generación</h1>
+  <p>
+    <strong>Una arquitectura soberana y <i>mobile-first</i> para portales de inversión inmobiliaria, caracterizada por su ultra performance, inteligencia de datos y una experiencia de usuario de élite.</strong>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/build-passing-brightgreen.svg" alt="Estado del Build"/>
+    <img src="https://img.shields.io/badge/quality-elite-blueviolet.svg" alt="Calidad del Código"/>
+    <img src="https://img.shields.io/badge/stack-Next.js%20%7C%20Supabase-orange.svg" alt="Stack Tecnológico"/>
+    <img src="https://img.shields.io/badge/design-Mobile%20First-pink.svg" alt="Diseño Mobile First"/>
+  </p>
+</div>
 
-<a alt="Nx logo" href="https://nx.dev" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/nrwl/nx/master/images/nx-logo.png" width="45"></a>
+---
 
-✨ Your new, shiny [Nx workspace](https://nx.dev) is almost ready ✨.
+**Imobilia Props** es la materialización de un portal inmobiliario moderno, construido sobre los principios de **Domain-Driven Design (DDD)**, **Performance-First** y un enfoque de diseño **Mobile-First**. A través de un monorepo inteligente Nx, orquestamos un ecosistema de aplicaciones y librerías desacopladas que funcionan en perfecta sinergia para ofrecer una experiencia fluida en cualquier dispositivo.
 
-[Learn more about this workspace setup and its capabilities](https://nx.dev/nx-api/js?utm_source=nx_project&amp;utm_medium=readme&amp;utm_campaign=nx_projects) or run `npx nx graph` to visually explore what was created. Now, let's get you up to speed!
+## ✨ Características Principales
 
-## Finish your CI setup
+Este proyecto está diseñado para ser una solución integral y de alta gama para el sector inmobiliario, incluyendo:
 
-[Click here to finish setting up your workspace!](https://cloud.nx.app/connect/Kr0NiOnYvV)
+-   **📱 Diseño Mobile-First:** Cada componente y vista se diseña y construye priorizando la experiencia en dispositivos móviles, garantizando una usabilidad y rendimiento impecables, que luego escalan elegantemente a pantallas más grandes.
+-   **🚀 Ultra Performance:** Estrategia de renderizado **Static-First (SSG/ISR)** con Next.js App Router para tiempos de carga casi instantáneos, crucial para usuarios móviles con conexiones variables.
+-   **🏗️ Arquitectura DDD "Plug & Play":** Monorepo Nx donde cada dominio de negocio (`properties`, `users`, `payments`) es una librería independiente y reutilizable, facilitando el mantenimiento y la escalabilidad.
+-   **🎨 UI/UX de Élite:** Construido con **Tailwind CSS v4**, componentes `shadcn/ui` y animaciones `framer-motion` para una experiencia memorable. Soporte nativo para theming **Claro y Oscuro**.
+-   **🌐 Internacionalización (i18n) a Escala:** Preparado para **128 idiomas**, con enrutamiento inteligente basado en la preferencia del usuario (cookie), su ubicación (IP), o la configuración de su navegador (`Accept-Language`).
+-   **🔭 Observabilidad Holística (Logging):** Sistema de logging isomórfico (cliente y servidor) que captura desde interacciones de usuario hasta el rendimiento de las Server Actions, persistiendo los datos en Supabase para análisis forense y monitorización de la salud del sistema.
+-   **🧠 Sistema de Inteligencia de Visitantes:**
+    -   **Tracking de Origen:** Middleware que perfila a cada visitante, capturando `fingerprint`, `UTM tags`, `geolocalización` y `user-agent`.
+    -   **Píxeles de Marketing:** Integración nativa con **Google Analytics 4** y **Píxeles de Meta (Facebook/Instagram)** para un seguimiento preciso de campañas y conversiones.
+-   **🔐 Autenticación y Dashboards por Rol:** Sistema de login propio sobre **Supabase Auth**, con dashboards dedicados y protegidos para **Clientes**, **Administradores** y **Desarrolladores**.
+-   **💳 Área de Pagos Integrada:**
+    -   Pasarela de pago segura para procesar transacciones con **tarjeta de crédito**.
+    -   Soporte para métodos de pago locales como **PIX** (para el mercado brasileño).
+-   **🏢 Showroom Virtual de Propiedades:** Páginas de detalle inmersivas para cada propiedad, con galerías de imágenes optimizadas y capacidad para integrar tours virtuales 360°.
+-   **✍️ Ecosistema de Contenido (CMS):** Un **Blog** integrado y una sección de **Noticias Inmobiliarias** para estrategias de Inbound Marketing.
+-   **📊 Widget de Indicadores Económicos:** Componente dinámico para mostrar datos relevantes del mercado inmobiliario en tiempo real (ej. tasas de interés, valorización por zona).
+-   **📧 Comunicación y Captura de Leads:** Formulario de suscripción a **Newsletter** y sistema de contacto centralizado para la gestión de clientes potenciales.
 
+## 🏛️ Pila Tecnológica
 
-## Generate a library
+| Dominio                   | Tecnologías Clave                                                              |
+| ------------------------- | ------------------------------------------------------------------------------ |
+| **Framework**             | Next.js 14+ (App Router)                                                       |
+| **Backend & Base de Datos** | Supabase (PostgreSQL, Auth, Storage, Edge Functions)                           |
+| **Arquitectura**          | Monorepo Nx con Domain-Driven Design (DDD)                                     |
+| **Estilos y UI**          | Tailwind CSS v4, shadcn/ui, Radix UI, Framer Motion                            |
+| **Gestión de Estado**     | Zustand (Cliente), React Server Components (Servidor)                          |
+| **Validación de Datos**   | Zod (Contratos de datos de frontend a backend)                                 |
+| **Observabilidad**        | Sistema de Logging "Heimdall" (propio) con persistencia en Supabase            |
+| **Analíticas & Tracking** | Google Analytics 4, Meta Pixel                                                 |
+| **Pagos**                 | Stripe (Tarjetas de crédito, PIX)                                              |
+| **Internacionalización**  | `next-intl`, Enrutamiento por Locale                                           |
 
-```sh
-npx nx g @nx/js:lib packages/pkg1 --publishable --importPath=@my-org/pkg1
-```
+## 🏁 Primeros Pasos (Getting Started)
 
-## Run tasks
+1.  **Clonar:** `git clone https://URL_DEL_REPOSITORIO.git imobilia-props`
+2.  **Instalar:** `cd imobilia-props && pnpm install`
+3.  **Configurar Entorno:**
+    -   Copia `.env.local.example` a `.env.local`.
+    -   Rellena **todas** las variables de entorno, especialmente las de `Supabase`, `Stripe`, `Google Analytics` y `Meta Pixel`.
+4.  **Iniciar Desarrollo:** `pnpm nx serve portal-web`
+5.  Accede a `http://localhost:4200`.
 
-To build the library use:
+## 📂 Arquitectura del Proyecto
 
-```sh
-npx nx build pkg1
-```
-
-To run any task with Nx use:
-
-```sh
-npx nx <target> <project-name>
-```
-
-These targets are either [inferred automatically](https://nx.dev/concepts/inferred-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) or defined in the `project.json` or `package.json` files.
-
-[More about running tasks in the docs &raquo;](https://nx.dev/features/run-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Versioning and releasing
-
-To version and release the library use
-
-```
-npx nx release
-```
-
-Pass `--dry-run` to see what would happen without actually releasing the library.
-
-[Learn more about Nx release &raquo;](https://nx.dev/features/manage-releases?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Keep TypeScript project references up to date
-
-Nx automatically updates TypeScript [project references](https://www.typescriptlang.org/docs/handbook/project-references.html) in `tsconfig.json` files to ensure they remain accurate based on your project dependencies (`import` or `require` statements). This sync is automatically done when running tasks such as `build` or `typecheck`, which require updated references to function correctly.
-
-To manually trigger the process to sync the project graph dependencies information to the TypeScript project references, run the following command:
-
-```sh
-npx nx sync
-```
-
-You can enforce that the TypeScript project references are always in the correct state when running in CI by adding a step to your CI job configuration that runs the following command:
-
-```sh
-npx nx sync:check
-```
-
-[Learn more about nx sync](https://nx.dev/reference/nx-commands#sync)
-
-
-[Learn more about Nx on CI](https://nx.dev/ci/intro/ci-with-nx#ready-get-started-with-your-provider?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Install Nx Console
-
-Nx Console is an editor extension that enriches your developer experience. It lets you run tasks, generate code, and improves code autocompletion in your IDE. It is available for VSCode and IntelliJ.
-
-[Install Nx Console &raquo;](https://nx.dev/getting-started/editor-setup?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-## Useful links
-
-Learn more:
-
-- [Learn more about this workspace setup](https://nx.dev/nx-api/js?utm_source=nx_project&amp;utm_medium=readme&amp;utm_campaign=nx_projects)
-- [Learn about Nx on CI](https://nx.dev/ci/intro/ci-with-nx?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [Releasing Packages with Nx release](https://nx.dev/features/manage-releases?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-- [What are Nx plugins?](https://nx.dev/concepts/nx-plugins?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
-
-And join the Nx community:
-- [Discord](https://go.nx.dev/community)
-- [Follow us on X](https://twitter.com/nxdevtools) or [LinkedIn](https://www.linkedin.com/company/nrwl)
-- [Our Youtube channel](https://www.youtube.com/@nxdevtools)
-- [Our blog](https://nx.dev/blog?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects)
+El proyecto sigue una estructura clara que separa las aplicaciones (puntos de entrada) de las librerías de lógica de negocio y UI.
+/
+├── apps/
+│ ├── portal-web/ # Aplicación Next.js principal (Cliente)
+│ ├── admin-dashboard/ # Dashboard de Administración
+│ └── user-dashboard/ # Dashboard de Usuario
+└── libs/
+├── shared/ # Código agnóstico y reutilizable
+│ ├── ui/ # Componentes de UI "tontos" (Button, Card)
+│ ├── utils/ # Helpers y Hooks
+│ └── feature-logger/ # El sistema de observabilidad (Heimdall)
+├── properties/ # Dominio de Propiedades
+│ ├── data-access/ # Lógica de Supabase, Server Actions
+│ └── feature-search/ # Componentes "inteligentes" para búsqueda
+├── users/ # Dominio de Usuarios
+│ ├── data-access/ # Lógica de autenticación
+│ └── feature-auth/ # Formularios de Login/Registro
+└── payments/ # Dominio de Pagos
+└── data-access/ # Lógica de integración con Stripe

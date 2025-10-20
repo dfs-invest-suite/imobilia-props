@@ -16,6 +16,9 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@imobilia-props/source"]
+    "customConditions": ["@imobilia-props/source"],
+    "paths": {
+      "@imobilia/shared/telemetry": ["shared/telemetry/src/index.ts"]
+    }
   }
 }
